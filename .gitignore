@@ -1,0 +1,4 @@
+# ไม่เอาไฟล์ข้อมูลสำรองของ MySQL
+db_data/
+.DS_Store
+Thumbs.db
